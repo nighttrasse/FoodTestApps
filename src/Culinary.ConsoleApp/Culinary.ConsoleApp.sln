@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11709.299
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Culinary.ConsoleApp", "Culinary.ConsoleApp.csproj", "{FF42C36C-14E1-5336-BE54-2F84F6DCF621}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CulinaryService", "..\HttpCulinaryService\CulinaryService.csproj", "{31D55024-53B5-40F3-CCA6-943D286F4AFC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FF42C36C-14E1-5336-BE54-2F84F6DCF621}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF42C36C-14E1-5336-BE54-2F84F6DCF621}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF42C36C-14E1-5336-BE54-2F84F6DCF621}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF42C36C-14E1-5336-BE54-2F84F6DCF621}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31D55024-53B5-40F3-CCA6-943D286F4AFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31D55024-53B5-40F3-CCA6-943D286F4AFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31D55024-53B5-40F3-CCA6-943D286F4AFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31D55024-53B5-40F3-CCA6-943D286F4AFC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FBCFD8D5-0AC8-492D-8D55-E2F69F025E08}
+	EndGlobalSection
+EndGlobal

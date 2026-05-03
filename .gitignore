@@ -23,6 +23,11 @@ bld/
 [Ll]og/
 [Ll]ogs/
 
+# Solution artifacts
+*.suo
+*.user
+*.vs
+
 # .NET Core
 project.lock.json
 project.fragment.lock.json
